@@ -66,11 +66,17 @@ ros-noetic-lms1xx \
 ros-noetic-velodyne-description
 ```
 ### Python Poetry
-
+```
+curl -sSL https://raw.githubusercontent.com/python-poetry/poetry/master/get-poetry.py | python3 -
+source $HOME/.poetry/env
+```
 
 ## Recommendations (Optional)
 - oh-my-zsh
 - Visual Studio Code
+
+### oh-my-zsh
+
 
 ## For Windows Users
 - WSL2 (Windows-Subsystem for Linux)
